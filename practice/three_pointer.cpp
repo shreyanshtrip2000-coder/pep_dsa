@@ -15,3 +15,6 @@ int main()
 
     return 0;
 }
+
+//question - we have an array of short intergers having 3 elements, and the address of the first element is 10. What will be the other address of other elements;
+//answer - address array : [10, 11, 12]
